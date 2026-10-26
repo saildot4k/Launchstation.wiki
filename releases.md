@@ -1,0 +1,61 @@
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/releases.html sha256=8a17369b6c6f772546018f0c13031a4be0b778beeff87d89bbc254707b691425 -->
+
+<h1>Downloads &amp; Releases</h1>
+<p class="lead">Install the latest verified package and review the current Rolling changelog summary.</p>
+
+<div class="btn-row">
+  <a class="btn" href="https://github.com/NathanNeurotic/Launchstation/releases/tag/latest">Latest release</a>
+  <a class="btn ghost" href="https://github.com/NathanNeurotic/Launchstation/actions">Build checks</a>
+</div>
+
+<h2 id="assets">Release assets</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Package</th>
+      <th>Packed executable</th>
+      <th>Installation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>APP_LAUNCHSTATION.zip</td>
+      <td>LAUNCHSTATION.ELF</td>
+      <td>Extract <code>APP_LAUNCHSTATION/</code> to a supported filesystem.</td>
+    </tr>
+    <tr>
+      <td>APP_LAUNCHSTATION.psu</td>
+      <td>LAUNCHSTATION.ELF</td>
+      <td>Use PSU Paste to install <code>APP_LAUNCHSTATION/</code> on a memory card.</td>
+    </tr>
+    <tr>
+      <td>APP_LAUNCHSTATION-DS.zip</td>
+      <td>LAUNCHSTATION-DS.ELF</td>
+      <td>Extract <code>APP_LAUNCHSTATION-DS/</code> to a supported filesystem.</td>
+    </tr>
+    <tr>
+      <td>APP_LAUNCHSTATION-DS.psu</td>
+      <td>LAUNCHSTATION-DS.ELF</td>
+      <td>Use PSU Paste to install <code>APP_LAUNCHSTATION-DS/</code> on a memory card.</td>
+    </tr>
+  </tbody>
+</table>
+<p>Each package includes the ELF plus updater support files (<code>title.cfg</code>, <code>WLE-UPDATE-CA.PEM</code>, <code>BGM.ADP</code>). ZIP and PSU payloads match.</p>
+
+<p><strong>Upgrading an older installation:</strong> updaters expecting standalone ELFs or two-file PSUs need one manual installation of the new package before using the newer four-file PSU format. Back up existing settings before replacing an app folder.</p>
+
+<h2 id="changelog">Rolling changelog summary</h2>
+<ul>
+  <li>Infinite wrap-around navigation for dashboard lists and file-browser views.</li>
+  <li>Safer replacement when pasting over existing files (old copy preserved until replacement is verified).</li>
+  <li>Copy/delete overlays now show cleaner progress with filename, remaining size in MB and smooth progress fill.</li>
+  <li>Cross-device copy reliability improvements for short reads/writes and storage handoff timing.</li>
+  <li>Clock-save and storage-load reliability fixes across restart and card/driver transitions.</li>
+</ul>
+<p>
+  Full details: <a href="https://github.com/NathanNeurotic/Launchstation/releases/tag/latest">latest release notes</a> ·
+  <a href="https://github.com/NathanNeurotic/Launchstation/blob/master/CHANGELOG.md">CHANGELOG.md</a>.
+</p>
+
+<h2 id="notes">Notes</h2>
+<p>The <code>-DS</code> packages enable inherited PS3/PS4 controller support; standard packages keep the standard PS2 pad driver. CI success and package integrity do not replace real hardware validation. If a new rolling build regresses on your console, keep a known-good baseline and report console model, source hash and reproduction steps.</p>
