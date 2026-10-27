@@ -1,4 +1,4 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/dashboard.html sha256=e247cecdec5313a9d846f3f694ae25dfc1d08e2b9bd73d85b1474c213e02076b -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/dashboard.html sha256=e06153793d7e5791e8e2649584c9f09ee4158051eaba2447edf28bafaa875b87 -->
 
 <h1>Dashboard: Current Navigation</h1>
 <p class="lead">LAUNCHSTATION now has four visible top-level tabs. Applications live under Home; Files is the actual native File Browser, not an extra landing page.</p>
@@ -20,6 +20,6 @@
 <h2 id="tools-cautions">Tools cautions</h2>
 <p>Long caution messages in Tools scroll upward slowly inside the warning box so the entire message can be read. The text pauses at the end for two seconds, then restarts from the beginning. Selecting another tool restarts its caution text. Messages that fit remain still.</p>
 <h2 id="navigation">Navigation</h2>
-<p><b>L1/R1</b> cycles Home, Files, Tools and Settings. <b>START</b> opens the global menu; press it again to close the menu. File Browser supports context actions and multi-selection. The visible section count is four even though compatibility code retains older internal section identifiers.</p>
+<p><b>L1/R1</b> cycles Home, Files, Tools and Settings. File Browser supports context actions and multi-selection. The visible section count is four even though compatibility code retains older internal section identifiers.</p>
 <h2 id="display">Status and visuals</h2>
 <p>Clock, notifications, confirmation toasts, animation, BGM, screen calibration and themes have explicit display settings. Dashboard double buffering reduces horizontal scanout tearing, but passing CI does not establish every console/display combination is flicker-free. See <a href="themes">Themes &amp; BGM</a> and <a href="troubleshooting">Troubleshooting</a>.</p>
