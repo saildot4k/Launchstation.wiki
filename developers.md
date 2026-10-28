@@ -1,12 +1,14 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/developers.html sha256=9453b4842bde4c6c8ac5362dc0c2805c218a555333361da8b0604315acd573cf -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/developers.html sha256=9cd84871dd62430a235656d2a8ffc5244dd4b284effd552328a58624e88a4d34 -->
 
 <h1>Developer and Documentation Maintenance</h1><p class="lead">Keep source behavior, user instructions, CI contracts, release packaging and third-party attribution synchronized.</p>
 <h2 id="repo">Source of truth</h2><p>The public site is generated from <code>docs-site/content/*.html</code> plus <code>docs-site/manifest.json</code> by <code>docs-site/build.py</code>. <code>docs/wiki/*.md</code> contains the version-controlled, wiki-style guide set. A separate synchronization workflow publishes these guides and the site reference pages to GitHub Wiki, preserving unmanaged pages and history. Do not hand-edit the generated <code>gh-pages</code> branch: the publishing workflow replaces it.</p>
 <h2 id="sdk">TechWritesCode PS2BUILD SDK</h2>
 <p>Launchstation is built and validated with the <a href="https://ps2.techwritescode.dev/guide/getting-started"><b>PS2BUILD SDK by TechWritesCode</b></a>. It supplies our EE/IOP toolchains, SDK packages and <code>ps2.yaml</code> build workflow for local development and CI. Follow the official guide to install the SDK, then run the commands below.</p>
-<pre><code>ps2build build
+<pre><code>python3 scripts/gen_githash.py
+ps2build build
 python scripts/configure_ds34.py
 ps2build build -c .ps2-ds34.yaml -o build-ds34</code></pre>
+<p>Regenerate <code>githash.h</code> after changing commits. It supplies the installed commit ID for Build information and the updater. Source archives without Git metadata identify themselves as <code>local</code> and cannot verify update ancestry. CI requires a checkout and verifies the full commit ID in both compiled release ELFs before packaging.</p>
 <h2 id="build">Build and validate the documentation</h2><pre><code>python3 docs-site/build.py --out site --zip Launchstation-Documentation.zip</code></pre><p>The generator checks the page inventory, unresolved template fragments, site assets, and internal HTML links before writing the offline archive.</p>
 <h2 id="ci">Main CI gates</h2><ul>
 <li>Compiled host regression contracts for device/USB/PAD timing, navigation, settings, MMCE filesystem and Game ID switching, and update safeguards.</li>
