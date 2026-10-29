@@ -1,4 +1,4 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs/wiki/Releases-and-Recovery.md sha256=b6f6d808b74d5db8ae8ff3e78569110107b6d3c0de0cc5af89f700a38fac8125 -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs/wiki/Releases-and-Recovery.md sha256=ceb404824aaef137c476d0e42e180e6e519ff2e1d612398b482470d2d8b8a88b -->
 
 # Rolling release installation, native updates and recovery
 
@@ -9,6 +9,9 @@
 A standard install folder has `LAUNCHSTATION.ELF`, `title.cfg`, `WLE-UPDATE-CA.PEM` and `BGM.ADP`. The DS package has `LAUNCHSTATION-DS.ELF` and its own APP folder. Keep customized configuration and sidecar files when upgrading.
 
 ## Native updater
+
+Choose **Tools > System > Check for updates**, directly below **About
+Launchstation**, in a build with native HTTPS support.
 
 Update checks, commit ancestry comparisons and package downloads use `saildot4k/Launchstation` on GitHub. Builds compiled with the previous NathanNeurotic endpoint need one manual installation of the corrected matching ZIP/PSU package before they can use this update source. Preserve existing settings and custom sidecars when installing it.
 
