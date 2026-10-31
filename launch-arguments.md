@@ -1,7 +1,7 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/launch-arguments.html sha256=16945311e913afe19ba961744c3060268a8988fad6e9891561d0c575140a30df -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/launch-arguments.html sha256=e5dca01377ee73e3a31f76d83c2e370717ae173e3b5c6b2bc11415bcbc6e9121 -->
 
 <h1>Launch Arguments</h1><p class="lead">Launchstation can cache a user argument list, consume a sidecar <code>.arg</code> file, or launch directly from a Text Editor buffer.</p>
-<h2 id="file-browser">File Browser workflow</h2><ol><li>Select a Text Editor-supported argument file.</li><li>Open its operations menu and choose <b>Launch ELF with Args</b>.</li><li>Launchstation parses and caches the argument lines in memory.</li><li>Select the target ELF. The cached arguments are appended after the normal handoff path.</li></ol>
+<h2 id="file-browser">File Browser workflow</h2><ol><li>Select a Text Editor-supported argument file.</li><li>Open its operations menu and choose <b>Use as launch arguments</b> (<b>Launch ELF with Args</b> in the classic browser). The action is dimmed and cannot be selected for folders or files that cannot be opened in the Text Editor, or when the device does not support this action.</li><li>Launchstation parses and caches the argument lines in memory.</li><li>Select the target ELF. The cached arguments are appended after the normal handoff path.</li></ol>
 <h2 id="editor">Text Editor workflow</h2><p>The Text Editor offers the same action for the current in-memory buffer. Unsaved edits are used, which makes it convenient for testing launch flags without repeatedly writing the argument file.</p>
 <h2 id="sidecar">Automatic sidecar arguments</h2><p>For an ordinary ELF launch, Launchstation checks for a same-directory sidecar whose base name matches the ELF, for example:</p><pre class="tree"><code>APPS/
 ├── BOOT.ELF
