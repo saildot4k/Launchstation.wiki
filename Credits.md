@@ -1,4 +1,4 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/credits.html sha256=704fdf60b5ffad7d0fd6c47aed8532351db6ea6e2d6eb619483c94afc57d4943 -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/credits.html sha256=29fa5d1d0826a3b3dae7fd8cf07f857e11178573c2ca8e3441c5a561d85f60c5 -->
 
 <h1>Credits, Third-Party Projects &amp; Licenses</h1>
 <p class="lead">LAUNCHSTATION builds on decades of PS2 homebrew. This page distinguishes upstream code, checked-in components, external programs launched by the user, referenced projects and community contributions.</p>
@@ -26,6 +26,7 @@
 <li><a href="https://github.com/Mbed-TLS/mbedtls" target="_blank" rel="noopener"><b>Mbed TLS</b></a> — HTTPS dependency for the built-in updater, built from upstream source under Apache-2.0.</li>
 <li><a href="https://fonts.google.com/specimen/Roboto" target="_blank" rel="noopener"><b>Roboto font</b></a> — Bundled font notice: docs/licenses/Roboto-COPYRIGHT.txt.</li>
 <li><a href="https://www.pixelsagas.com/" target="_blank" rel="noopener"><b>Emotion Engine Regular/Bold</b></a> — Neale Davidson / Pixel Sagas. Embedded font atlases; original license: docs/licenses/Emotion-Engine-LICENSE.txt. Source versions and regeneration: docs/font-generation.md.</li>
+<li><a href="https://pictogrammers.com/library/mdi/icon/rocket-launch/" target="_blank" rel="noopener"><b>Material Design Icons rocket-launch</b></a> — Pictogrammers / MDI contributors. Vendored SVG adapted for the shared icon atlas; Apache-2.0 notice: docs/licenses/Material-Design-Icons-LICENSE.txt.</li>
 <li><a href="https://github.com/rickgaiser/neutrino" target="_blank" rel="noopener"><b>Neutrino</b></a> — External PS2 ISO loader maintained independently; the ELF and its configuration are not bundled.</li>
 <li><a href="https://www.psx-place.com/threads/popstarter.19139/" target="_blank" rel="noopener"><b>POPStarter</b></a> — krHACKen's independent PS1 VCD launcher, not included with Launchstation.</li>
 <li><a href="https://github.com/Gageformer/Ember" target="_blank" rel="noopener"><b>Ember</b></a> — Gageformer's external PS1 core, not bundled; beta builds have their own distribution terms.</li>
