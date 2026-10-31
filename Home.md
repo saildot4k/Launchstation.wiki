@@ -1,4 +1,4 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs/wiki/Home.md sha256=ebd8820746ebba242036e9283dabde832c93fcaddc10facb0a989f8ac93d3425 -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs/wiki/Home.md sha256=0e6f08519fd807de00239b17e3137b28ddec201f8f04b0817538994194d6ee8a -->
 
 # LAUNCHSTATION wiki home
 
@@ -12,7 +12,7 @@ This is the maintained Markdown guide collection stored in the repository. An au
 2. [Releases, updates and rollback](Releases-and-Recovery) — standard vs DS34, package sidecars, staging files and preserved baseline.
 3. [Themes and wallpaper example](Theme-and-Wallpaper-Guide) — 4:3 dimensions, PNG sample, safe-area tips and import instructions.
 4. [Third-party credits, origin and licenses](Third-Party-Credits) — all referenced upstream projects, bundled code and external integration roles.
-5. [USB stability audit](https://github.com/saildot4k/Launchstation/blob/f43297436ff5684070f9bcd9e7dc8ee4de64cb93/USB-STABILITY-AUDIT-2026-10-08.md) — known risk areas and preserved hardware-tested baseline.
+5. [USB stability audit](https://github.com/saildot4k/Launchstation/blob/c47903a7219726968b7d6b7de862ce79417f3dc0/USB-STABILITY-AUDIT-2026-10-08.md) — known risk areas and preserved hardware-tested baseline.
 
 ## Source-of-truth policy
 
