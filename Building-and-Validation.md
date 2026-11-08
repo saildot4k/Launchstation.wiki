@@ -1,8 +1,8 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs/wiki/Building-and-Validation.md sha256=9af57cf751e78c6c0863fbf98c39a575e16da696c3ca1c4d5ec4057b5afbaad0 -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs/wiki/Building-and-Validation.md sha256=c69f2aa7298442b16af16061fc84c2dfccfb3767adeb97a43dff6e7f1d7d2174 -->
 
 # Building and validation
 
-Launchstation is built and validated with the **PS2BUILD SDK by [TechWritesCode](https://github.com/techwritescode)**. It provides our EE/IOP toolchains, SDK packages and `ps2.yaml` build workflow, locally and in CI. Start with the [official PS2BUILD installation and guide](https://ps2.techwritescode.dev/guide/getting-started).
+Launchstation is built and validated with the **PS2BUILD SDK by [TechWritesCode](https://github.com/techwritescode)**. It provides our EE/IOP toolchains, SDK packages and `ps2.yaml` build workflow, locally and in CI. Start with the [official PS2BUILD installation and guide](https://ps2build.dev/guide/installation).
 
 ```sh
 python3 scripts/gen_githash.py
