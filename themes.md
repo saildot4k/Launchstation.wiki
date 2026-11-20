@@ -1,4 +1,4 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/themes.html sha256=48defcbba14a21892ce7c3cf0c9020f825b359fef2ab0ea20aa6090952209e26 -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/themes.html sha256=074f0183fc027ce58394db38087377884c4e1670f9bfa2f6a476c95ccca62ad8 -->
 
 <h1>Display, Themes &amp; BGM</h1><p class="lead">The dashboard is PS2-inspired but deliberately configurable rather than forcing one presentation.</p>
 <h2 id="selection">Selection presentation</h2><p>Selection style can be changed instead of forcing a single hue/glow. Selected and unselected device cards use the same geometry; focus adds emphasis without resizing/reflowing the card.</p>
@@ -18,7 +18,7 @@
 <ul>
 <li><strong>Format:</strong> PNG, maximum file size 1.5 MB and source dimensions 2048 &times; 2048. A non-interlaced RGB or indexed 320 &times; 240 PNG is an easy choice.</li>
 <li><strong>Safe area:</strong> keep important subject matter away from the extreme edges. CRT overscan and screen centering vary, and dashboard panels or hints may cover parts of the image.</li>
-<li><strong>Contrast:</strong> use a dark or subdued background behind text and adjust theme brightness, panel opacity and text colours if needed.</li>
+<li><strong>Contrast:</strong> use a dark or subdued background behind text and adjust theme brightness, panel opacity and text colors if needed.</li>
 <li><strong>Other ratios:</strong> 320 &times; 256 is 5:4, and 320 &times; 224 is 10:7; both are supported inputs but are not the ideal 4:3 canvas. 16:9 sources are cropped horizontally.</li>
 </ul>
 <h3 id="wallpaper-setup">How to enable one</h3>
