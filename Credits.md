@@ -1,4 +1,4 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/credits.html sha256=029a2ea7ec52138af63e0a912f05972dadfdad2285559fa17d4809bdca36c6cc -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/credits.html sha256=ba8eb73b8e704af4887940fe112d398b986fb9da7aef32c2f7de06fe8e7d33d1 -->
 
 <h1>Credits, Third-Party Projects &amp; Licenses</h1>
 <p class="lead">LAUNCHSTATION builds on decades of PS2 homebrew. This page distinguishes upstream code, checked-in components, external programs launched by the user, referenced projects and community contributions.</p>
@@ -27,6 +27,7 @@
 <li><a href="https://fonts.google.com/specimen/Roboto" target="_blank" rel="noopener"><b>Roboto font</b></a> — Bundled font notice: docs/licenses/Roboto-COPYRIGHT.txt.</li>
 <li><a href="https://www.pixelsagas.com/" target="_blank" rel="noopener"><b>Emotion Engine Regular/Bold</b></a> — Neale Davidson / Pixel Sagas. Embedded font atlases; original license: docs/licenses/Emotion-Engine-LICENSE.txt. Source versions and regeneration: docs/font-generation.md.</li>
 <li><a href="https://pictogrammers.com/library/mdi/icon/rocket-launch/" target="_blank" rel="noopener"><b>Material Design Icons rocket-launch</b></a> — Pictogrammers / MDI contributors. Vendored SVG adapted for the shared icon atlas; Apache-2.0 notice: docs/licenses/Material-Design-Icons-LICENSE.txt.</li>
+<li><a href="https://www.flaticon.com/free-icon/recycle_7480121" target="_blank" rel="noopener"><b>Recycle icon</b></a> — orvipixel / Flaticon. Package with circular arrows adapted for Check for updates in the shared theme-tinted atlas; Flaticon License, attribution required.</li>
 <li><a href="https://www.flaticon.com/free-icon/support_807303" target="_blank" rel="noopener"><b>Support icon</b></a> — Magnific / Flaticon. Crossed wrench and screwdriver adapted for the Tools icon in the shared theme-tinted atlas; Flaticon License, attribution required.</li>
 <li><a href="https://github.com/rickgaiser/neutrino" target="_blank" rel="noopener"><b>Neutrino</b></a> — External PS2 ISO loader maintained independently; the ELF and its configuration are not bundled.</li>
 <li><a href="https://www.psx-place.com/threads/popstarter.19139/" target="_blank" rel="noopener"><b>POPStarter</b></a> — krHACKen's independent PS1 VCD launcher, not included with Launchstation.</li>
