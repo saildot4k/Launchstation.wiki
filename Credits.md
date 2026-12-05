@@ -1,4 +1,4 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/credits.html sha256=ba8eb73b8e704af4887940fe112d398b986fb9da7aef32c2f7de06fe8e7d33d1 -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/credits.html sha256=82ee0dbdf1d5df0823cf6b38f13c7a4aa66102d9921d7cdcd3e3769acae371bd -->
 
 <h1>Credits, Third-Party Projects &amp; Licenses</h1>
 <p class="lead">LAUNCHSTATION builds on decades of PS2 homebrew. This page distinguishes upstream code, checked-in components, external programs launched by the user, referenced projects and community contributions.</p>
@@ -29,6 +29,9 @@
 <li><a href="https://pictogrammers.com/library/mdi/icon/rocket-launch/" target="_blank" rel="noopener"><b>Material Design Icons rocket-launch</b></a> — Pictogrammers / MDI contributors. Vendored SVG adapted for the shared icon atlas; Apache-2.0 notice: docs/licenses/Material-Design-Icons-LICENSE.txt.</li>
 <li><a href="https://www.flaticon.com/free-icon/recycle_7480121" target="_blank" rel="noopener"><b>Recycle icon</b></a> — orvipixel / Flaticon. Package with circular arrows adapted for Check for updates in the shared theme-tinted atlas; Flaticon License, attribution required.</li>
 <li><a href="https://www.flaticon.com/free-icon/support_807303" target="_blank" rel="noopener"><b>Support icon</b></a> — Magnific / Flaticon. Crossed wrench and screwdriver adapted for the Tools icon in the shared theme-tinted atlas; Flaticon License, attribution required.</li>
+<li><a href="https://www.flaticon.com/free-icon/finish_2164609" target="_blank" rel="noopener"><b>Finish icon</b></a> — Smashicons / Flaticon. Adapted for the HDD Manager boot flag with a checkmark cutout for the enabled state.</li>
+<li><a href="https://www.flaticon.com/free-icon/disc_8263330" target="_blank" rel="noopener"><b>Disc icon</b></a> — Flaticon. Resampled for CDVD Ripper in the shared theme-tinted atlas.</li>
+<li><a href="https://www.flaticon.com/free-icon/syringe_9583035" target="_blank" rel="noopener"><b>Syringe icon</b></a> — Flaticon. Resampled for Inject APA header in the shared theme-tinted atlas.</li>
 <li><a href="https://github.com/rickgaiser/neutrino" target="_blank" rel="noopener"><b>Neutrino</b></a> — External PS2 ISO loader maintained independently; the ELF and its configuration are not bundled.</li>
 <li><a href="https://www.psx-place.com/threads/popstarter.19139/" target="_blank" rel="noopener"><b>POPStarter</b></a> — krHACKen's independent PS1 VCD launcher, not included with Launchstation.</li>
 <li><a href="https://github.com/Gageformer/Ember" target="_blank" rel="noopener"><b>Ember</b></a> — Gageformer's external PS1 core, not bundled; beta builds have their own distribution terms.</li>

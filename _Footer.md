@@ -1,5 +1,5 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs/wiki sha256=fee0220a6c3bb6f5245752aa958ba80cd41d4c599cf53da559eaa80aac23efb9 -->
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs/wiki sha256=72b25c40523dc01b26b54d6d196daac05d6407dbb0564accc2637fa3658cc8ed -->
 
 [LAUNCHSTATION repository](https://github.com/saildot4k/Launchstation) · [Live documentation](https://nathanneurotic.github.io/Launchstation/) · [Release downloads](https://github.com/saildot4k/Launchstation/releases/tag/latest)
 
-Maintained from [documentation sources](https://github.com/saildot4k/Launchstation/tree/5f4ad76719c0843343efbe6be0e05d9e5dfb5d71/docs/wiki). Do not edit generated pages directly; propose changes in the source repository.
+Maintained from [documentation sources](https://github.com/saildot4k/Launchstation/tree/270167eeb53a04af9709c3019ba0c089260aaf0c/docs/wiki). Do not edit generated pages directly; propose changes in the source repository.
