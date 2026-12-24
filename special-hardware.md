@@ -1,4 +1,4 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/special-hardware.html sha256=57084464c6df4dd1a1a769b7232b428e46e0007c7afef8e55255bcb722ca1bdb -->
+<!-- R3LAUNCHELF-WIKI-SYNC source=docs-site/content/special-hardware.html sha256=57084464c6df4dd1a1a769b7232b428e46e0007c7afef8e55255bcb722ca1bdb -->
 
 <h1>PSX, Deckard &amp; RetroGem</h1><p class="lead">R3Z carries hardware-specific behavior for later slim consoles, DESR PSX systems and RetroGem-equipped consoles.</p>
 <h2 id="deckard">Deckard PS2 models</h2><p>On Deckard-family slim systems without a conventional internal expansion-bay HDD path, internal HDD/ATA cards are hidden where they are not meaningful. This avoids presenting dead hardware paths as normal choices.</p>

@@ -1,0 +1,25 @@
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/dashboard.html sha256=316e0cfdf629ae66e8408ab51c179a0e95c2fc7028311d2d6803b7b4b45b796f -->
+
+<h1>Dashboard: Current Navigation</h1>
+<p class="lead">LAUNCHSTATION now has four visible top-level tabs. Applications live under Home; Files is the actual native File Browser, not an extra landing page.</p>
+<h2 id="tabs">Four top-level tabs</h2>
+<table><thead><tr><th>Tab</th><th>Behavior in current builds</th></tr></thead><tbody>
+<tr><td><b>Home</b></td><td>Continue carousel, pinned/recent/favorite applications, <b>Applications</b> library shortcut, <b>Last folder</b> shortcut when available, and optional configured launch-key shortcuts.</td></tr>
+<tr><td><b>Files</b></td><td>Opens the native File Browser directly inside the dashboard frame. Browse drives and folders, operate on files and return to the same folder/selection after switching tabs.</td></tr>
+<tr><td><b>Tools</b></td><td>File Browser, Text Editor, USB unit diagnostics, HDD Manager, exploit installer, individual built-in and network tools.</td></tr>
+<tr><td><b>Settings</b></td><td>Appearance, Home/app library, sound, input, launching, devices/MMCE, network, and system settings.</td></tr>
+</tbody></table>
+<h2 id="home-apps">Home and Applications</h2>
+<p>Select <b>Applications</b> in Home &gt; Browse &amp; shortcuts to enter the full library without adding a fifth top-level tab. When Recent applications is set to 0 and no recent history is saved, entering Home opens this viewer automatically. Back returns to Browse &amp; shortcuts. Selecting Applications as the Start screen opens the full library with All selected. The library keeps its Grid/List/Carousel views, favorites, pins, filtering and recents. <b>SELECT</b> cycles application views. Add or remove a favorite from the application options; the result also displays a toast.</p>
+<p><b>Last folder</b> appears on Home after the browser has a valid remembered location. Optional launch-key shortcuts can be disabled without removing the Applications and Last folder navigation shortcuts.</p>
+<h2 id="files">Files and device discovery</h2>
+<p>Files is a persistent browser tab. Tools &gt; Essentials &gt; File Browser switches to this same tab and resumes its folder and selection. The list displays eleven rows above the status line and footer hints. The root lets you select devices and start lazy drivers; <b>Not checked</b> is not the same as absent. The old separate Devices landing view and Files landing page are not additional visible tabs.</p>
+<p>Asynchronous USB reads can complete after a tab change. Input remains guarded until outstanding reads finish, rather than treating a tab switch as permission to poll PAD immediately.</p>
+<h2 id="misc-commands">Built-in command targets</h2>
+<p>Tools exposes individual built-in utilities. The popup file browser for <b>Settings &gt; Launching &gt; Automatic start &amp; boot &gt; Automatic start target</b> and <b>Launch keys &gt; Choose target</b> retains <code>MISC/</code> for selecting built-in commands. <b>Configure</b> switches to Settings, and <b>File Browser</b> switches to Files.</p>
+<h2 id="tools-cautions">Tools cautions</h2>
+<p>Long caution messages in Tools scroll upward slowly inside the warning box so the entire message can be read. The text pauses at the end for two seconds, then restarts from the beginning. Selecting another tool restarts its caution text. Messages that fit remain still.</p>
+<h2 id="navigation">Navigation</h2>
+<p><b>L1/R1</b> cycles Home, Files, Tools and Settings. File Browser supports context actions and multi-selection. The visible section count is four even though compatibility code retains older internal section identifiers.</p>
+<h2 id="display">Status and visuals</h2>
+<p>Clock, notifications, confirmation toasts, animation, BGM, screen calibration and themes have explicit display settings. Dashboard double buffering reduces horizontal scanout tearing, but passing CI does not establish every console/display combination is flicker-free. See <a href="themes">Themes &amp; BGM</a> and <a href="troubleshooting">Troubleshooting</a>.</p>

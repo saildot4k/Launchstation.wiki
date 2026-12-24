@@ -1,7 +1,7 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/dashboard.html sha256=316e0cfdf629ae66e8408ab51c179a0e95c2fc7028311d2d6803b7b4b45b796f -->
+<!-- R3LAUNCHELF-WIKI-SYNC source=docs-site/content/dashboard.html sha256=4b648de4bc0185d410616ee056c7c02ca6e47ed7ef455e3a383cab28d28ff407 -->
 
 <h1>Dashboard: Current Navigation</h1>
-<p class="lead">LAUNCHSTATION now has four visible top-level tabs. Applications live under Home; Files is the actual native File Browser, not an extra landing page.</p>
+<p class="lead">R3LaunchELF now has four visible top-level tabs. Applications live under Home; Files is the actual native File Browser, not an extra landing page.</p>
 <h2 id="tabs">Four top-level tabs</h2>
 <table><thead><tr><th>Tab</th><th>Behavior in current builds</th></tr></thead><tbody>
 <tr><td><b>Home</b></td><td>Continue carousel, pinned/recent/favorite applications, <b>Applications</b> library shortcut, <b>Last folder</b> shortcut when available, and optional configured launch-key shortcuts.</td></tr>

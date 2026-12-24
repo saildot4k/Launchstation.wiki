@@ -1,8 +1,8 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs/wiki/Building-and-Validation.md sha256=3776755ba365f1aa98918204cc3e1c12a87eb43feff49c61f0d022f031edf106 -->
+<!-- R3LAUNCHELF-WIKI-SYNC source=docs/wiki/Building-and-Validation.md sha256=8c6ee2dfc9ae490858f3a0b44e1932e200c0f49d8fa6cc01889953406bd2495d -->
 
 # Building and validation
 
-Launchstation is built and validated with the **PS2BUILD SDK by [TechWritesCode](https://github.com/techwritescode)**. It provides our EE/IOP toolchains, SDK packages and `ps2.yaml` build workflow, locally and in CI. Start with the [official PS2BUILD installation and guide](https://ps2build.dev/guide/installation).
+R3LaunchELF is built and validated with the **PS2BUILD SDK by [TechWritesCode](https://github.com/techwritescode)**. It provides our EE/IOP toolchains, SDK packages and `ps2.yaml` build workflow, locally and in CI. Start with the [official PS2BUILD installation and guide](https://ps2build.dev/guide/installation).
 
 ```sh
 bash scripts/build_https_tls.sh

@@ -1,4 +1,4 @@
-<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/controls.html sha256=1d0b095d8485a139c3ea8449d3eb61f02099ffade286de3af64859ca5cdbe7e1 -->
+<!-- R3LAUNCHELF-WIKI-SYNC source=docs-site/content/controls.html sha256=1d0b095d8485a139c3ea8449d3eb61f02099ffade286de3af64859ca5cdbe7e1 -->
 
 <h1>Controls</h1><p class="lead">Button labels follow configured confirm/cancel mapping, so the face button can differ by region or preference.</p>
 <p>Confirmation popups use the displayed face buttons directly: Confirm performs the named action, and Back/Cancel dismisses it. For example, Confirm clears recent applications and Cancel keeps the list. D-pad input does not select an action, and there is no selection highlight.</p>

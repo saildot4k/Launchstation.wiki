@@ -1,0 +1,8 @@
+<!-- LAUNCHSTATION-WIKI-SYNC source=docs-site/content/hdd.html sha256=07d2d44f552e7e8765b51ab8d64f57dcecf3df38adff3095c22937f48102573b -->
+
+<h1>Internal HDD</h1><p class="lead">Launchstation retains classic APA/PFS management while surfacing HDD state through the dashboard.</p>
+<h2 id="apa">APA / PFS</h2><p>Open Files and select the internal HDD from the browser root. Opening an unprobed device starts its lazy HDD stack and exposes the APA/PFS partitions through the existing browser. Not checked remains actionable; confirmed absence does not.</p>
+<h2 id="manager">HDD Manager</h2><p>Tools → HDD Manager exposes classic partition-management functions such as create, remove, rename, expand, format and HDL-related information. Partition operations can destroy data; make backups before resizing, removing or formatting anything.</p>
+<h2 id="paths">Path forms</h2><p>Browser paths commonly use <code>hdd0:/partition/path/to/file</code>. Internally a mounted filesystem is represented as <code>pfsN:</code>. Loader helpers retain the owning APA partition so an ELF on PFS remains reachable through teardown/handoff.</p>
+<h2 id="common">Common partition workflows</h2><p><code>__common</code> is frequently used for shared application/data storage. The timestamp organizer also understands <code>hdd0:/__common/</code> alongside memory-card roots.</p>
+<h2 id="exfat">ATA / exFAT is separate</h2><p>ATA/exFAT storage is not the same thing as APA/PFS. It uses the BDM/FATFS path and appears as its own device class where compiled. Neutrino can use the ATA backend for an ISO on this path.</p>
